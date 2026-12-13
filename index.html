@@ -2,203 +2,104 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <title>CPCCC – Circuito Paranaense de Concursos de Cerveja Caseira</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" href="img/favicon.png" type="image/png" />
-  <link rel="stylesheet" href="css/style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CPCCC — Circuito Paranaense de Concursos de Cerveja Caseira</title>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body data-page="home">
-  <header>
-    <div class="header-inner">
-      <div class="logo">
-        <img
-          src="img/logo-cpccc-header.png"
-          alt="CPCCC – Circuito Paranaense de Concursos de Cerveja Caseira"
-          class="logo-img"
-        />
-        <div class="logo-text">
-          <div class="logo-text-main">Circuito Paranaense</div>
-          <div class="logo-text-sub">de Concursos de Cerveja Caseira</div>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Header -->
+  <header class="border-b border-[#E1E4DA] bg-white/85 backdrop-blur-md sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="flex items-start sm:items-center gap-3.5">
+        <img src="img/logo-cpccc-header.png" alt="Logo CPCCC" class="h-12 w-auto object-contain shrink-0 mt-0.5 sm:mt-0" onerror="this.style.display='none'" />
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="w-2 h-2 rounded-full bg-[#4D5B42]"></span>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-[#6C7862]">
+              <a href="https://www.instagram.com/acerva_paranaense/" target="_blank" rel="noopener noreferrer" class="hover:text-[#4D5B42] underline decoration-[#C8CFC0] underline-offset-2 transition">ACERVA-PR</a>
+              &amp;
+              <a href="https://www.instagram.com/concerva_mga/" target="_blank" rel="noopener noreferrer" class="hover:text-[#4D5B42] underline decoration-[#C8CFC0] underline-offset-2 transition">CONCERVA MARINGÁ</a>
+            </span>
+          </div>
+          <h1 class="font-editorial text-lg sm:text-2xl font-semibold text-[#2F3828] leading-tight mt-0.5">
+            Circuito Paranaense de Concursos de Cerveja Caseira
+          </h1>
+          <div id="etapas-subtitle" class="mt-1.5 flex flex-col gap-0.5 text-xs text-[#586052]"></div>
         </div>
       </div>
 
-      <nav>
-        <a href="index.html">Início</a>
-        <a href="ranking.html">Ranking geral</a>
-        <a href="categorias.html">Mestres por estilo</a>
-      </nav>
+      <!-- Edition Switcher -->
+      <div class="flex items-center gap-3 self-start md:self-center shrink-0">
+        <div class="inline-flex p-1 rounded-xl bg-[#EAECE4] border border-[#E1E4DA]">
+          <button data-year-btn="2026" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold">Edição 2026</button>
+          <button data-year-btn="2025" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold">Edição 2025</button>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-card">
-        <div class="hero-logo">
-          <img src="img/logo-cpccc-hero.png"
-            alt="CPCCC – Circuito Paranaense de Concursos de Cerveja Caseira" />          
-          <div>
-            <div class="hero-tagline">🍺 CPCCC 2025</div>
-            <h1>Os destaques da cerveja caseira no Paraná</h1>
-          </div>
-        </div>
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-7">
 
-        <p class="hero-highlight">
-          O Circuito Paranaense de Concursos de Cerveja Caseira (CPCCC) reúne 
-          os resultados dos concursos de cerveja caseira organizados pela
-          CONCERVA Maringá e pela ACervA Paranaense, em um único circuito anual.
-        </p>
-        <p>
-          As notas das súmulas dos juízes e os bônus por medalhas se transformam em
-          pontuação para definir o ranking geral e os Mestres de cada escola cervejeira.
-        </p>
+    <!-- Navigation & Search Bar -->
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-7">
+      <nav class="inline-flex flex-wrap gap-1.5 bg-white p-1.5 rounded-2xl border border-[#E1E4DA] self-start">
+        <button data-tab-btn="visao-geral" class="px-4 py-2 rounded-xl text-sm font-semibold">Visão Geral</button>
+        <button data-tab-btn="escolas" class="px-4 py-2 rounded-xl text-sm font-medium">Escolas Cervejeiras</button>
+        <button data-tab-btn="regulamento" class="px-4 py-2 rounded-xl text-sm font-medium">Regulamento</button>
+      </nav>
 
-        <div class="hero-meta">
-          <div class="chip">Maringá &amp; Curitiba</div>
-          <div class="chip">Súmulas &amp; medalhas</div>
-          <div class="chip">Ranking anual</div>
-        </div>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="ranking.html">
-            Ver ranking geral 2025
-          </a>
-          <a class="btn btn-secondary" href="categorias.html">
-            Ver mestres por estilo
-          </a>
-        </div>
+      <div class="relative w-full sm:w-72">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Buscar cervejeiro ou estilo..."
+          class="w-full pl-3.5 pr-4 py-2 text-sm bg-white border border-[#E1E4DA] rounded-xl focus:outline-none focus:border-[#4D5B42] text-[#22261F] placeholder-[#6C7862]"
+        />
       </div>
+    </div>
 
-      <aside class="hero-side">
-        <div>
-          <div class="hero-side-title">Panorama do circuito</div>
-          <div class="hero-side-main">Quem brilhou nos copos paranaenses.</div>
-          <div class="hero-side-sub">
-            Consolidação dos concursos da CONCERVA Maringá e da ACervA Paranaense, com
-            classificação geral e por escolas cervejeiras.
-          </div>
+    <!-- Dynamic View -->
+    <div id="view-container"></div>
 
-          <ul class="hero-list">
-            <li>Ranking geral por ano (segmento Geral).</li>
-            <li>Mestres das escolas: Alemã, Americana, Belga, Inglesa e Especialidade.</li>
-            <li>Baseado em notas de súmula e bônus por medalhas e BOS.</li>
-          </ul>
-        </div>
-
-        <div class="hero-year-pill">
-          <span class="hero-year-dot"></span>
-          <span>Edição atual: 2025 · Circuito em construção contínua</span>
-        </div>
-      </aside>
-    </section>
-
-    <!-- NOVA SEÇÃO: Top 3 do ano -->
-    <section class="section">
-      <h2>Top 3 do circuito em <span id="top3-ano">–</span></h2>
-      <p>
-        As três pessoas cervejeiras com maior pontuação no ranking geral do circuito, somando
-        os resultados dos concursos de Maringá e Curitiba.
-      </p>
-
-      <div id="top3-container" class="top3-card">
-        <!-- preenchido via JavaScript -->
-      </div>
-      <div id="top3-msg" class="message"></div>
-    </section>
-
-    <section class="section">
-      <h2>Concursos que fazem parte do circuito</h2>
-      <p>
-        O circuito é formado pela soma de desempenho das pessoas cervejeiras nos concursos
-        oficiais das associações participantes:
-      </p>
-
-      <div class="concursos">
-        <div class="concursos-row">
-          <a
-            class="concursos-link"
-            href="https://beerawardsplatform.com/v-concurso-paranaense-de-cerveja-caseira-maringa"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span class="concursos-link-title">🍻 Concurso de Maringá · CONCERVA</span>
-            <span class="concursos-link-sub">Beer Awards Platform</span>
-          </a>
-
-          <a
-            class="concursos-link"
-            href="https://beerawardsplatform.com/paranaense25"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span class="concursos-link-title">🍻 Concurso de Curitiba · ACervA PR</span>
-            <span class="concursos-link-sub">Beer Awards Platform</span>
-          </a>
-        </div>
-
-        <div class="concursos-tag">
-          os resultados desses concursos alimentam o ranking do circuito.
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>Regulamento do circuito</h2>
-      <p>
-        O regulamento detalha como as notas são convertidas em pontuação, quais são os
-        critérios de desempate e como são definidas as categorias de Mestres por escola.
-      </p>
-
-      <div class="regulamento-grid">
-        <div class="regulamento-thumb">
-          <div class="regulamento-badge">Regulamento oficial</div>
-          <img src="img/regulamento-capa.png" alt="Capa do regulamento do CPCCC 2025" />
-        </div>
-        <div>
-          <p class="regulamento-text">
-            Você pode consultar o documento completo do regulamento do CPCCC, incluindo a
-            metodologia de pontuação, pesos de súmulas, bônus por medalhas, BOS e critérios de
-            elegibilidade.
-          </p>
-          <div class="hero-actions" style="margin-top: 10px;">
-            <a
-              class="btn btn-primary"
-              href="https://drive.google.com/file/d/1D8QLvKdYZpmrV-tXKOU6VxO8LHHVYYRe/view"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Abrir regulamento (PDF)
-            </a>
-          </div>
-
-          <div class="social-links" style="margin-top: 14px;">
-            <strong>Associações participantes:</strong>
-            <a class="insta-link" href="https://www.instagram.com/concervamga1/" target="_blank">
-              <svg viewBox="0 0 24 24" class="insta-icon">
-                <path fill="currentColor" d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h10zm-5 3a5 5 0 1 0 0 10a5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6a3 3 0 0 1 0-6zm4.5-.25a1.25 1.25 0 1 0 0-2.5a1.25 1.25 0 0 0 0 2.5z"/>
-              </svg>
-              CONCERVA Maringá
-            </a><br />
-            <a class="insta-link" href="https://www.instagram.com/acerva_paranaense/" target="_blank">
-              <svg viewBox="0 0 24 24" class="insta-icon">
-                <path fill="currentColor" d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h10zm-5 3a5 5 0 1 0 0 10a5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6a3 3 0 0 1 0-6zm4.5-.25a1.25 1.25 0 1 0 0-2.5a1.25 1.25 0 0 0 0 2.5z"/>
-              </svg>
-              ACervA Paranaense
-           </a>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
-  <footer>
-    <div class="footer-top">
-      CPCCC – Circuito Paranaense de Concursos de Cerveja Caseira
+  <!-- Footer -->
+  <footer class="border-t border-[#E1E4DA] bg-white mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#6C7862]">
+      <div>CPCCC — Circuito Paranaense de Concursos de Cerveja Caseira</div>
+      <div>
+        Realização:
+        <a href="https://www.instagram.com/acerva_paranaense/" target="_blank" rel="noopener noreferrer" class="font-medium text-[#4D5B42] hover:underline">ACERVA-PR</a>
+        &amp;
+        <a href="https://www.instagram.com/concerva_mga/" target="_blank" rel="noopener noreferrer" class="font-medium text-[#4D5B42] hover:underline">CONCERVA Maringá</a>
+      </div>
     </div>
-    <div class="footer-bottom">
-      CONCERVA Maringá & ACervA Paranaense
-    </div>
-  </footer>  
+  </footer>
 
-  <script src="js/load-csv.js" defer></script>
+  <!-- Sample Details Modal -->
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop">
+    <div class="bg-white rounded-3xl border border-[#E1E4DA] max-w-xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-6 py-5 border-b border-[#E1E4DA] flex items-start justify-between gap-4 bg-[#F6F7F3]">
+        <div>
+          <h3 id="modal-title" class="font-editorial text-xl font-semibold text-[#2F3828]"></h3>
+          <p id="modal-subtitle" class="text-xs text-[#586052] mt-0.5"></p>
+        </div>
+        <button id="modal-close" class="w-8 h-8 rounded-full bg-white border border-[#E1E4DA] flex items-center justify-center text-[#586052] hover:text-[#22261F] cursor-pointer">✕</button>
+      </div>
+      <div id="modal-body" class="px-6 py-4 overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- Modular Data & App Scripts -->
+  <script src="data/2025.js"></script>
+  <script src="data/2026.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>

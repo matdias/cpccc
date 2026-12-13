@@ -1,0 +1,66 @@
+:root {
+  --bg-page: #F6F7F3;
+  --bg-surface: #FFFFFF;
+  --bg-sage: #EAECE4;
+  --bg-sage-hover: #DFE3D6;
+  --olive-primary: #4D5B42;
+  --olive-dark: #2F3828;
+  --olive-muted: #6C7862;
+  --gold-accent: #B48642;
+  --gold-soft: #F7F1E6;
+  --text-main: #22261F;
+  --text-secondary: #586052;
+  --border-subtle: #E1E4DA;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bento-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.bento-card-interactive {
+  cursor: pointer;
+}
+
+.bento-card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: var(--olive-muted);
+  box-shadow: 0 12px 28px -8px rgba(47, 56, 40, 0.08);
+}
+
+.character-art {
+  mix-blend-mode: multiply;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.bento-card-interactive:hover .character-art {
+  transform: scale(1.04);
+}
+
+.modal-backdrop {
+  background: rgba(34, 38, 31, 0.45);
+  backdrop-filter: blur(4px);
+}
