@@ -333,9 +333,9 @@
 
         <div class="mt-6 pt-5 border-t border-[#E1E4DA] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div class="text-xs text-[#6C7862]">Consulte todos os critérios de desempate e a tabela completa de estilos BJCP por escola.</div>
-          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-[#EAECE4] text-[#4D5B42] border border-[#D4DACB] self-start sm:self-auto">
-            📄 Acesse o regulamento completo (PDF em breve)
-          </span>
+          <a href="assets/regulamento.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-[#4D5B42] text-white hover:bg-[#2F3828] transition self-start sm:self-auto">
+            📄 Acesse o regulamento completo (PDF) ↗
+          </a>
         </div>
       </div>
     `;
@@ -419,8 +419,8 @@
     els.tabBtns.forEach(btn => {
       const isSelected = btn.getAttribute('data-tab-btn') === currentTab;
       btn.className = isSelected
-        ? 'px-4 py-2 rounded-xl text-sm font-semibold bg-[#2F3828] text-white transition cursor-pointer'
-        : 'px-4 py-2 rounded-xl text-sm font-medium text-[#586052] hover:bg-[#EAECE4] transition cursor-pointer';
+        ? 'px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap flex-1 sm:flex-none text-center bg-[#2F3828] text-white transition cursor-pointer'
+        : 'px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-medium whitespace-nowrap flex-1 sm:flex-none text-center text-[#586052] hover:bg-[#EAECE4] transition cursor-pointer';
     });
     render();
   }
